@@ -23,7 +23,7 @@ contains 6 classes: Fruit,MyGameGUI,AutoAlgo,Range,Robot,SimpleGameClient.
 
 **Tests:**
 
-contains 5 junit: DEdgeTest, DNodeTest, DGraphTest, algorithmsTest, Ex2Test.
+contains 5 junit: DEdgeTest, DNodeTest, DGraphTest, algorithmsTest, FruitTest, RobotTest.
 
 **utils:**
 
