@@ -1,4 +1,4 @@
-public void setList_Robots(List<Robot> list_Robots) -
+
 
 public void runGameAuto () -
 running the automatic game.
